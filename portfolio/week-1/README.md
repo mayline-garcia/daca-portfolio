@@ -1,5 +1,4 @@
 # Week 1: SQL basics
-# Week 1 — SQL
 
 ## My SQL work
 
