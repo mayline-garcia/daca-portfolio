@@ -4,7 +4,7 @@ During Week 1, I started learning SQL and exploring the UrbanStyle database. I p
 
 ## My individual work
 
-During Week 1, I worked on Toomas's report and completed additional SQL exercises.
+I worked on Toomas's report and completed additional SQL exercises.
 
 - **SQL practice:** I practised filtering and sorting data, counting rows, checking missing values, finding duplicates and exploring sales values.
 - **Supabase:** I used the SQL Editor to run my queries and check the results.
