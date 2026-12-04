@@ -1,35 +1,35 @@
-# Week 1: SQL basics
+# Week 1: SQL Basics
 
 During Week 1, I started learning SQL and exploring the UrbanStyle database. I practised writing queries in Supabase and learned how to investigate data, check data quality and understand query results.
 
-## My individual work
+## My Individual Work
 
 I worked on Toomas's report and completed additional SQL exercises.
 
-- **SQL practice:** I practised filtering and sorting data, counting rows, checking missing values, finding duplicates and exploring sales values.
-- **Supabase:** I used the SQL Editor to run my queries and check the results.
+- **SQL practice:** I practised filtering and sorting data, counting rows, checking missing values, identifying duplicates and exploring sales values.
+- **Supabase:** I used the SQL Editor to run my queries and review the results.
 - **Data exploration:** I investigated the `sales`, `customers` and `products` tables.
 
-My individual work and results are available here:
+My individual E-learning work and results are available here:
 
 - [My SQL queries — Toomas report](https://github.com/mayline-garcia/daca-portfolio/blob/main/portfolio/week-1/individual/week1_toomas_report.sql)
 - [Toomas report — query results](https://github.com/mayline-garcia/daca-portfolio/blob/main/portfolio/week-1/individual/Toomas%20report-%20Query.png)
 - [Try it yourself — query results](https://github.com/mayline-garcia/daca-portfolio/blob/main/portfolio/week-1/individual/Try%20it%20yourself_%20queries_%20U1%20step%205,%20U2%20step%206%20and%20U3%20step%206.png)
 - [My Toomas report summary](https://github.com/mayline-garcia/daca-portfolio/blob/main/portfolio/week-1/individual/toomas_report.md)
 
-**Supabase – My individual SQL queries**
+**Supabase — My individual SQL queries**
 
 [View my Week 1 SQL queries](https://supabase.com/dashboard/project/qimkcwfamwqprxcnqopy/sql/6803d685-7e1b-434a-901f-f0d83cea2c57)
 
-## My findings
+## My Findings
 
-I found a difference of **5,116** between the total sales rows and the number of distinct invoice IDs, **1,487** sales rows without a customer ID, a highest sale value of **€2,170.40**, and **305** sales rows with a total price of €0 or less, corresponding to **302** distinct invoices.
+I found a difference of **5,116** between the total number of sales rows and the number of distinct invoice IDs. I also found **1,487** sales rows without a customer ID, a highest sale value of **€2,170.40**, and **305** sales rows with a total price of €0 or less, corresponding to **302** distinct invoices.
 
-## How I used AI
+## How I Used AI
 
-AI helped me understand SQL concepts and review my queries; I ran them myself in Supabase, checked the returned numbers and used the results to prepare my report.
+AI helped me understand SQL concepts and review my queries. I ran the queries myself in Supabase, checked the returned numbers and used the results to prepare my report.
 
-## Reflect
+## Reflection
 
 ### What surprised you when you saw real data for the first time?
 
@@ -41,9 +41,9 @@ I was surprised by the amount of information in the database. It would be imposs
 
 ### Where in your own work so far could you have used `WHERE` or `COUNT`?
 
-I used `WHERE total_price <= 0` to find sales with a total price of zero euros or less. I used `COUNT(*)` to count rows when checking duplicates, missing customer IDs and sales of zero euros or less.
+I used `WHERE total_price <= 0` to find sales with a total price of zero euros or less. I used `COUNT(*)` to count rows when checking duplicates, missing customer IDs and sales with a total price of zero euros or less.
 
-## Query for the Week 10 final presentation
+## Query for the Week 10 Final Presentation
 
 **Selected query:** Which products have the highest sales values in online and physical stores?
 
@@ -55,9 +55,18 @@ I would like to investigate this further as I learn how to combine data from dif
 
 ---
 
-## My team contribution
+## My Week 1 Exploration
 
-My assigned role in the Week 1 group work was **Role D – Sales channels and locations (Sales Dimensions Explorer)**.
+My assigned role in the Week 1 group work was **Role D – Sales Dimensions Explorer**.
+
+I explored the `sales` table to investigate the sales channels, store locations, payment methods and records with missing location information.
+
+My individual exploration files are available here:
+
+- [Sales exploration SQL queries](individual/week1_sales_exploration.sql)
+- [Sales exploration results](individual/week1_results_screenshot.pdf)
+
+## My Team Contribution
 
 My responsibility was to investigate how and where UrbanStyle sells its products by exploring the sales channels, store locations, payment methods and missing location information.
 
@@ -72,12 +81,12 @@ One of the 15 highest-value online sales records also had a `NULL` value in `cus
 
 My investigation contributed to the team's overall understanding of UrbanStyle's sales data.
 
-## Team resources
+## Team Resources
 
-**GitHub – Team Week 1 work**
+**GitHub — Team Week 1 work**
 
 [View the team's Week 1 README](https://github.com/martin-chizhov/urbanstyle-marketing-data/blob/main/portfolio/week-1/README.md)
 
-**Supabase – Group queries (Role D)**
+**Supabase — Group queries (Role D)**
 
 [View my team's Role D SQL queries](https://supabase.com/dashboard/project/gxqjkdmccdykdzbyqsvo/sql/0196511d-d066-48d5-abde-08cfa8213101)
