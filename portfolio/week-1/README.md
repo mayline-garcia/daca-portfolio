@@ -87,4 +87,4 @@ My individual exploration files are available here:
 
 **Supabase — Group queries (Role D)**
 
-[View the team's Role D SQL queries](https://supabase.com/dashboard/project/gxqjkdmccdykdzbyqsvo/sql/0196511d-d066-48d5-abde-08cfa8213101)
+[View the team's Role D SQL queries]([https://supabase.com/dashboard/project/gxqjkdmccdykdzbyqsvo/sql/0196511d-d066-48d5-abde-08cfa8213101](https://supabase.com/dashboard/project/qimkcwfamwqprxcnqopy/sql/aa791c90-0440-48c3-98dc-741d86750622)
