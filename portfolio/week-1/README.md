@@ -55,20 +55,11 @@ I would like to investigate this further as I learn how to combine data from dif
 
 ---
 
-## My Week 1 Exploration
+## My Week 1 Group Role – Role D: Sales Dimensions Explorer
 
 My assigned role in the Week 1 group work was **Role D – Sales Dimensions Explorer**.
 
 I explored the `sales` table to investigate the sales channels, store locations, payment methods and records with missing location information.
-
-My individual exploration files are available here:
-
-- [Sales exploration SQL queries](individual/week1_sales_exploration.sql)
-- [Sales exploration results](individual/week1_results_screenshot.pdf)
-
-## My Team Contribution
-
-My responsibility was to investigate how and where UrbanStyle sells its products by exploring the sales channels, store locations, payment methods and missing location information.
 
 My findings were:
 
@@ -79,7 +70,10 @@ My findings were:
 
 One of the 15 highest-value online sales records also had a `NULL` value in `customer_id`.
 
-My investigation contributed to the team's overall understanding of UrbanStyle's sales data.
+My individual exploration files are available here:
+
+- [Sales exploration SQL queries](https://github.com/mayline-garcia/daca-portfolio/blob/main/portfolio/week-1/individual/week1_sales_exploration.sql)
+- [Sales exploration results](https://github.com/mayline-garcia/daca-portfolio/blob/main/portfolio/week-1/individual/week1_results_screenshot.pdf)
 
 ## Team Resources
 
@@ -87,6 +81,10 @@ My investigation contributed to the team's overall understanding of UrbanStyle's
 
 [View the team's Week 1 README](https://github.com/martin-chizhov/urbanstyle-marketing-data/blob/main/portfolio/week-1/README.md)
 
+**Team Data Landscape**
+
+[View the shared team document and results](team/week1_data_landscape.md)
+
 **Supabase — Group queries (Role D)**
 
-[View my team's Role D SQL queries](https://supabase.com/dashboard/project/gxqjkdmccdykdzbyqsvo/sql/0196511d-d066-48d5-abde-08cfa8213101)
+[View the team's Role D SQL queries](https://supabase.com/dashboard/project/gxqjkdmccdykdzbyqsvo/sql/0196511d-d066-48d5-abde-08cfa8213101)
