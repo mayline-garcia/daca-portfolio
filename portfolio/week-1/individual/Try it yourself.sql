@@ -17,3 +17,4 @@ SELECT COUNT(*) AS products,
        COUNT(DISTINCT category) AS categories,
        COUNT(*) - COUNT(retail_price) AS price_missing
 FROM products;
+ 
