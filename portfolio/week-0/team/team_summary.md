@@ -1,11 +1,23 @@
-# Week 0 – Team Summary
+# Week 0 – Role D: Team Charter Coordinator
 
-My assigned role was **Role D – Team Charter Coordinator**.
+## Team Charter Deliverables
 
-I helped prepare the Team Charter and document our team agreements. The information was recorded in the team's Supabase `team_charter` table, and the charter was added to our shared GitHub repository.
+As Role D, I worked on the Team Charter documentation and its organisation in the team's shared resources.
 
-## Team Resources
+The main deliverables of my role were:
 
-- [Team GitHub Repository](https://github.com/martin-chizhov/urbanstyle-marketing-data)
-- [Team Charter](https://github.com/martin-chizhov/urbanstyle-marketing-data/blob/main/portfolio/week-0/charter.md)
-- [Team Supabase Project](https://supabase.com/dashboard/project/gxqjkdmccdykdzbyqsvo/editor/17661?schema=public)
+**1. Team Charter – GitHub**
+
+The documented team agreements, including communication, collaboration and role rotation.
+
+[View charter.md](https://github.com/martin-chizhov/urbanstyle-marketing-data/blob/main/portfolio/week-0/charter.md)
+
+**2. Team Charter – Supabase**
+
+The `team_charter` table in the team's Supabase project, containing the recorded team agreements.
+
+[Open Supabase – Team Charter](https://supabase.com/dashboard/project/gxqjkdmccdykdzbyqsvo/editor/17661?schema=public)
+
+**3. Screenshot Evidence**
+
+![Team Charter Supabase Screenshot](team_charter_supabase_screenshot.png)
