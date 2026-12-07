@@ -35,4 +35,56 @@ AI helped me understand SQL concepts and review my queries. I ran the queries my
 
 I was surprised by the amount of information in the database. It would be impossible to review everything manually when a business needs to move quickly.
 
-### Why do `COUNT(*)` and `COUNT(DISTINCT invoice_id)` give different numbers, and why does that matter to To
+### Why do `COUNT(*)` and `COUNT(DISTINCT invoice_id)` give different numbers, and why does that matter to Toomas?
+
+`COUNT(*)` counts all rows, while `COUNT(DISTINCT invoice_id)` counts unique invoice IDs. In UrbanStyle, there are 15,234 rows but only 10,118 unique invoices. This matters to Toomas because duplicate rows can make the sales data look larger than it really is.
+
+### Where in your own work so far could you have used `WHERE` or `COUNT`?
+
+I used `WHERE total_price <= 0` to find sales with a total price of zero euros or less. I used `COUNT(*)` to count rows when checking duplicates, missing customer IDs and sales with a total price of zero euros or less.
+
+## Query for the Week 10 Final Presentation
+
+**Selected query:** Which products have the highest sales values in online and physical stores?
+
+**Why I chose it:**
+
+I chose this question because I want to compare the two sales channels and understand which products generate the highest sales values.
+
+I would like to investigate this further as I learn how to combine data from different UrbanStyle tables using `JOIN`.
+
+---
+
+## My Week 1 Group Role – Role D: Sales Dimensions Explorer
+
+My assigned role in the Week 1 group work was **Role D – Sales Dimensions Explorer**.
+
+I explored the `sales` table to investigate the sales channels, store locations, payment methods and records with missing location information.
+
+My findings were:
+
+- **Sales channels:** `online` and `pood`.
+- **Store locations:** Tallinn, Pärnu and Tartu.
+- **Payment methods:** instalment payments (`järelmaks`), card (`kaart`) and cash (`sularaha`).
+- **Missing location information:** 5,204 records had `NULL` in the `store_location` column. The group investigation showed that these records were online sales.
+
+One of the 15 highest-value online sales records also had a `NULL` value in `customer_id`.
+
+My individual exploration files are available here:
+
+- [Sales exploration SQL queries](https://github.com/mayline-garcia/daca-portfolio/blob/main/portfolio/week-1/individual/week1_sales_exploration.sql)
+- [Sales exploration results](https://github.com/mayline-garcia/daca-portfolio/blob/main/portfolio/week-1/individual/week1_results_screenshot.pdf)
+
+## Team Resources
+
+**GitHub — Team Week 1 work**
+
+[View the team's Week 1 README](https://github.com/martin-chizhov/urbanstyle-marketing-data/blob/main/portfolio/week-1/README.md)
+
+**Team Data Landscape**
+
+[View the shared team document and results](team/week1_data_landscape.md)
+
+**Supabase — Group queries (Role D)**
+
+[View the team's Role D SQL queries](https://supabase.com/dashboard/project/gxqjkdmccdykdzbyqsvo/sql/0196511d-d066-48d5-abde-08cfa8213101)
