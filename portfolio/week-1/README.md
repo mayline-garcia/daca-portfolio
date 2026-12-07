@@ -1,14 +1,10 @@
 # Week 1: SQL Basics
 
-During Week 1, I started learning SQL and exploring the UrbanStyle database. I practised writing queries in Supabase and learned how to investigate data, check data quality and understand query results.
+During Week 1, I started learning SQL and exploring the UrbanStyle database. I practised writing queries and learned how to investigate data quality and understand query results.
 
 ## My Individual Work
 
-I worked on Toomas's report and completed additional SQL exercises.
-
-- **SQL practice:** I practised filtering and sorting data, counting rows, checking missing values, identifying duplicates and exploring sales values.
-- **Supabase:** I used the SQL Editor to run my queries and review the results.
-- **Data exploration:** I investigated the `sales`, `customers` and `products` tables.
+I worked on Toomas's report, completed additional SQL exercises and investigated the `sales`, `customers` and `products` tables.
 
 My individual E-learning work and results are available here:
 
@@ -16,10 +12,6 @@ My individual E-learning work and results are available here:
 - [Toomas report — query results](https://github.com/mayline-garcia/daca-portfolio/blob/main/portfolio/week-1/individual/Toomas%20report-%20Query.png)
 - [Try it yourself — Results](https://github.com/mayline-garcia/daca-portfolio/blob/main/portfolio/week-1/individual/Try%20it%20yourself%20-%20Results.png)
 - [My Toomas report summary](https://github.com/mayline-garcia/daca-portfolio/blob/main/portfolio/week-1/individual/toomas_report.md)
-
-**Supabase — My individual SQL queries**
-
-[View my Week 1 SQL queries](https://supabase.com/dashboard/project/qimkcwfamwqprxcnqopy/sql/6803d685-7e1b-434a-901f-f0d83cea2c57)
 
 ## My Findings
 
@@ -59,31 +51,35 @@ I would like to investigate this further as I learn how to combine data from dif
 
 My assigned role in the Week 1 group work was **Role D – Sales Dimensions Explorer**.
 
-I explored the `sales` table to investigate the sales channels, store locations, payment methods and records with missing location information.
-
-My findings were:
+My findings from the `sales` table were:
 
 - **Sales channels:** `online` and `pood`.
 - **Store locations:** Tallinn, Pärnu and Tartu.
 - **Payment methods:** instalment payments (`järelmaks`), card (`kaart`) and cash (`sularaha`).
 - **Missing location information:** 5,204 records had `NULL` in the `store_location` column. The group investigation showed that these records were online sales.
+- **Highest-value online sales:** One of the 15 highest-value online sales records also had a `NULL` value in `customer_id`.
 
-One of the 15 highest-value online sales records also had a `NULL` value in `customer_id`.
+### Additional Role D Investigation
 
-My individual exploration files are available here:
+As an optional advanced extension, I compared online and in-store records and explored the distribution of in-store transactions by location. I also investigated the 10 highest-value cash transactions in Tartu.
+
+**Results:**
+
+- **Online:** 5,204 records.
+- **In-store:** 10,030 records.
+- **Tallinn:** 5,704 records.
+- **Tartu:** 2,708 records.
+- **Pärnu:** 1,618 records.
+
+My Role D SQL queries and results are available here:
 
 - [Sales exploration SQL queries](https://github.com/mayline-garcia/daca-portfolio/blob/main/portfolio/week-1/individual/week1_sales_exploration.sql)
 - [Sales exploration results](https://github.com/mayline-garcia/daca-portfolio/blob/main/portfolio/week-1/individual/week1_results_screenshot.pdf)
 
 ## Team Resources
 
-**GitHub — Team Week 1 work**
-
-[View the team's Week 1 README](https://github.com/martin-chizhov/urbanstyle-marketing-data/blob/main/portfolio/week-1/README.md)
-
-**Team Data Landscape**
-
-[View the shared team document and results](team/week1_data_landscape.md)
+- [Team Week 1 README](https://github.com/martin-chizhov/urbanstyle-marketing-data/blob/main/portfolio/week-1/README.md)
+- [Team Data Landscape](team/week1_data_landscape.md)
 
 **Supabase — Group queries (Role D)**
 
