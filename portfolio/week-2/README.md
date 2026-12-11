@@ -25,14 +25,21 @@ These findings show why data quality checks are important before using the data 
 
 AI helped me understand SQL concepts and review my query. I ran the query myself in Supabase, checked the results and documented my findings.
 
-## Team Work
-Team Work – Role E
+## Team Work – Role E
+
 As the Validator & Quality Control + Business-Synthesis Lead, I reviewed and cross-checked the findings from Roles A–D.
 
 My contribution was to bring the different results together, identify the main data quality concerns and prepare a business recommendation for Toomas.
 
 I also completed the Department Bridge activity by comparing our team's shared finding with the result from another team. The cross-check confirmed that both teams obtained the same result for the duplicate-row query.
 
-The team's consolidated findings and business recommendation are documented in the shared team report.
+### My Role E Files
 
-Team Week 2 portfolio
+- [Department Bridge Report](individual/week2_role_e_bridge.md)
+- [Department Bridge SQL](individual/week2_role_e_department_bridge.sql)
+
+### Team Deliverable
+
+- [Week 2 – Team Cleaning Report](team/week2_team_cleaning_report.pdf)
+
+The team's consolidated findings and business recommendation are documented in the shared team report.
