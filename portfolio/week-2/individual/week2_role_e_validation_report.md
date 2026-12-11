@@ -54,6 +54,12 @@ There are 592 customers who appear in the customers table who do not appear in t
 
 **Other team's number:** 5,116 `duplicate_rows`
 
+**SQL query:**
+
+```sql
+ SELECT COUNT(*) - COUNT(DISTINCT invoice_id) AS duplicate_rows FROM sales_test;
+```
+
 **Cross-Check:**
 
 SAME. Our team ran the same SQL query on our sales_test table and obtained 5,116 duplicate rows.
