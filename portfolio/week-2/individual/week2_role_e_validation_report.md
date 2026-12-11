@@ -54,9 +54,9 @@ There are 592 customers who appear in the customers table who do not appear in t
 
 **Other team's number:** 5,116 `duplicate_rows`
 
-**Comparison:**
+**Cross-Check:**
 
-Our team shared the number of customers without recorded purchases (592). The other team shared the number of duplicate rows (5,116). Each team contributed a different data-quality finding from UrbanStyle's data.
+SAME. Our team ran the same SQL query on our sales_test table and obtained 5,116 duplicate rows.
 
 ## 4. SQL Evidence – Validation and Department Bridge
 
@@ -78,6 +78,3 @@ This link provides access to the team's shared Week 2 work and data-quality repo
 
 UrbanStyle's data currently has quality issues across sales, customer and product records, as well as cross-validation findings, including duplicates, missing values and inconsistent city names. The first priority should be to review duplicate records and missing or inconsistent information to improve data reliability. The 592 customers without purchase records and 12 products without recorded sales should also be investigated to understand whether these are genuine business situations or data issues. Finally, the 810 price differences should be checked to distinguish valid discounts from possible errors. Improving data quality will help UrbanStyle make more reliable business decisions, and we should consider adding a ‘discount’ field in the sales table.
 
-## 7. Conclusion
-
-The validation process helped bring together the findings from all four data-quality areas. The results show that UrbanStyle needs further data checks and improvements before relying fully on the data for business decisions.
