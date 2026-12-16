@@ -25,6 +25,14 @@ These findings show why data quality checks are important before using the data 
 
 AI helped me understand SQL concepts and review my query. I ran the query myself in Supabase, checked the results and documented my findings.
 
+## For the Final Presentation
+
+**Selected query: How many duplicate sales records are in UrbanStyle's sales table?
+
+**Why I chose it:
+
+I chose this query because duplicate records can affect the accuracy of UrbanStyle's sales reports. It helped identify 5,116 extra records in the original sales table. I would like to show how SQL can help identify data quality problems and why cleaning the data is important before using it for business decisions.
+
 ## Team Work – Role E
 
 As the Validator & Quality Control + Business-Synthesis Lead, I reviewed and cross-checked the findings from Roles A–D.
