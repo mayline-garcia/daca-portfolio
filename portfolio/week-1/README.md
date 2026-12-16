@@ -35,14 +35,11 @@ I was surprised by the amount of information in the database. It would be imposs
 
 I used `WHERE total_price <= 0` to find sales with a total price of zero euros or less. I used `COUNT(*)` to count rows when checking duplicates, missing customer IDs and sales with a total price of zero euros or less.
 
-## Query for the Week 10 Final Presentation
+## Final Presentation – Week 10
 
 **Selected query:** Which products have the highest sales values in online and physical stores?
 
-**Why I chose it:**
-
 I chose this question because I want to compare the two sales channels and understand which products generate the highest sales values.
-
 I would like to investigate this further as I learn how to combine data from different UrbanStyle tables using `JOIN`.
 
 ---
