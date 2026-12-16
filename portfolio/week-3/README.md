@@ -9,6 +9,7 @@ I completed Anna's campaign plan and the three "Try it yourself" exercises by wr
 My individual file:
 
 - [JOIN queries with analysis](individual/n3_joins.sql)
+- [SQL queries in Supabase](https://supabase.com/dashboard/project/qimkcwfamwqprxcnqopy/sql/ed38c738-de09-4c8c-9820-d09e18118772?schema=public)
 
 ## Anna's Campaign Plan
 
