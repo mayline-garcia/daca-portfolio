@@ -27,9 +27,9 @@ AI helped me understand SQL concepts and review my query. I ran the query myself
 
 ## For the Final Presentation
 
-**Selected query: How many duplicate sales records are in UrbanStyle's sales table?
+- **Selected query:** How many duplicate sales records are in UrbanStyle's sales table?
 
-**Why I chose it:
+- **Why I chose it:**
 
 I chose this query because duplicate records can affect the accuracy of UrbanStyle's sales reports. It helped identify 5,116 extra records in the original sales table. I would like to show how SQL can help identify data quality problems and why cleaning the data is important before using it for business decisions.
 
