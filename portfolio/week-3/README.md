@@ -37,9 +37,9 @@ My Role A files:
 
 Sales + Customers JOIN queries
 
-SQL results screenshot
-
 Summary for Anna and Advanced Extension
+
+SQL results screenshot
 
 Role A SQL queries in Supabase
 
