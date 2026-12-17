@@ -35,16 +35,11 @@ As Role A, I used SQL JOINs to analyse customer purchases, identify top customer
 
 My Role A files:
 
-Sales + Customers JOIN queries
-
-Summary for Anna and Advanced Extension
-
-SQL results screenshot
-
-Role A SQL queries in Supabase
+- [Sales + Customers JOIN queries](individual/week3_A%20Sales%20%2B%20Customers%20_joins.sql)
+- [Summary for Anna and Advanced Extension](individual/week3_role%20A_Summary%20Anna_Advanced%20Extension.md)
+- [SQL results screenshot](individual/week3_role%20A_results_screenshot.pdf)
+- [Role A SQL queries in Supabase](https://supabase.com/dashboard/project/qimkcwfamwqprxcnqopy/sql/de0a3a6d-e1fe-43f1-aace-5a27b2424766)
 
 ### Team Deliverables
 
-Week 3 Team Report
-
-The team report will be completed as the other team contributions become available.
+- [Week 3 Team Report](team/week3_team_report.md.pdf)
