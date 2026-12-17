@@ -2,7 +2,7 @@
 
 During Week 2, I focused on identifying data quality problems in UrbanStyle's database using SQL.
 
-## My Individual WORK
+## My Individual Work
 
 I worked on Toomas's data quality report. I wrote and ran a SQL query in Supabase to identify duplicate rows, missing email addresses and sales records with dates after 28 February 2025.
 
