@@ -2,7 +2,7 @@
 
 During Week 3, I focused on combining data from different tables using SQL JOINs to analyse UrbanStyle's customers, sales and products.
 
-## My Individual Contribution
+## My Individual Work
 
 I completed Anna's campaign plan and the three "Try it yourself" exercises by writing and running SQL JOIN queries in Supabase.
 
@@ -29,10 +29,22 @@ AI helped me understand SQL JOINs and review my queries, while I wrote and ran t
 
 I chose this query because it combines three tables using INNER JOIN and identifies customers with the highest sales in each product category.
 
-## Team Work
+## Team Role A: Sales + Customers
 
-[Add Week 3 team contribution here.]
+As Role A, I used SQL JOINs to analyse customer purchases, identify top customers, compare sales by city and loyalty tier, and identify customers whose spending was above average.
+
+My Role A files:
+
+Sales + Customers JOIN queries
+
+SQL results screenshot
+
+Summary for Anna and Advanced Extension
+
+Role A SQL queries in Supabase
 
 ### Team Deliverables
 
-[Add Week 3 team files and links here.]
+Week 3 Team Report
+
+The team report will be completed as the other team contributions become available.
